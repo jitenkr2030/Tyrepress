@@ -1,0 +1,232 @@
+/* ============================================================
+   TYREPRESS ADMIN STYLES
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
+
+.tp-admin {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.tp-admin h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 24px;
+}
+
+.tp-admin h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Stats Grid */
+.tp-admin-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.tp-admin-stat {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: box-shadow 0.2s ease;
+}
+
+.tp-admin-stat:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.tp-admin-stat__number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    line-height: 1;
+    color: #ff6b00;
+}
+
+.tp-admin-stat--warning .tp-admin-stat__number {
+    color: #f59e0b;
+}
+
+.tp-admin-stat__label {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* Cards */
+.tp-admin-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+/* Vehicle Import */
+.tp-vehicle-import-zone {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.tp-vehicle-import-zone:hover {
+    border-color: #ff6b00;
+    background: #fff8f0;
+}
+
+/*
+
+
+.tp-vehicle-import-zone.dragover {
+    border-color: #ff6b00;
+    background: #fff2e6;
+}
+
+.tp-vehicle-import-zone p {
+    color: #666;
+    margin: 0;
+}
+
+.tp-vehicle-import-zone .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: #ccc;
+    margin-bottom: 12px;
+}
+
+/* Status Badges */
+.tp-status-badge {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.tp-status-badge--pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tp-status-badge--confirmed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.tp-status-badge--completed {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.tp-status-badge--cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.tp-status-badge--active {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.tp-status-badge--inactive {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.tp-status-badge--suspended {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Admin Table Enhancements */
+.tp-admin .wp-list-table .column-reference {
+    font-weight: 600;
+    font-family: 'DM Sans', monospace;
+}
+
+.tp-admin .wp-list-table .column-actions {
+    text-align: right;
+}
+
+/* Booking Detail Modal */
+.tp-booking-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.tp-booking-detail__field {
+    padding: 8px 0;
+}
+
+.tp-booking-detail__label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #999;
+    margin-bottom: 4px;
+}
+
+.tp-booking-detail__value {
+    font-size: 0.95rem;
+    color: #1e293b;
+}
+
+/* Admin Navigation Tabs */
+.tp-admin-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 24px;
+}
+
+.tp-admin-tab {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #666;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.15s ease;
+    cursor: pointer;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.tp-admin-tab:hover {
+    color: #1e293b;
+}
+
+.tp-admin-tab--active {
+    color: #ff6b00;
+    border-bottom-color: #ff6b00;
+}
+
+/* Responsive Admin */
+@media (max-width: 782px) {
+    .tp-admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tp-booking-detail {
+        grid-template-columns: 1fr;
+    }
+}

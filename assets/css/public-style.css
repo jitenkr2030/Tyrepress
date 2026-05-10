@@ -1,0 +1,407 @@
+/* ============================================================
+   TYREPRESS SUITE — PUBLIC STYLES
+   ============================================================ */
+
+/* AI Finder */
+.tp-ai-finder .tp-form-group {
+    margin-bottom: 16px;
+}
+
+.tp-ai-finder .tp-select,
+.tp-ai-finder .tp-input {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--bg-card, #1e1e1e);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 6px;
+    color: var(--text-primary, #f0ece4);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.15s ease;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.tp-ai-finder .tp-select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M6 8L1 3h10z' fill='%236a6560'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+}
+
+.tp-ai-finder .tp-select:focus,
+.tp-ai-finder .tp-input:focus {
+    outline: none;
+    border-color: #ff6b00;
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+}
+
+.tp-ai-finder .tp-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6a6560;
+    margin-bottom: 8px;
+}
+
+/* AI Result Cards */
+.tp-ai-product-card {
+    background: var(--bg-card, #1e1e1e);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.25s ease;
+}
+
+.tp-ai-product-card:hover {
+    border-color: #ff6b00;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.tp-ai-product-card__image {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #141414;
+}
+
+.tp-ai-product-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 16px;
+}
+
+.tp-ai-product-card__body {
+    padding: 16px;
+}
+
+.tp-ai-product-card__name {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text-primary, #f0ece4);
+}
+
+.tp-ai-product-card__reason {
+    font-size: 0.8rem;
+    color: var(--text-muted, #6a6560);
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.tp-ai-product-card__price {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    color: #ff6b00;
+    margin-bottom: 12px;
+}
+
+.tp-ai-product-card__actions {
+    display: flex;
+    gap: 8px;
+}
+
+.tp-ai-product-card__btn {
+    flex: 1;
+    padding: 10px 16px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+}
+
+.tp-ai-product-card__btn--primary {
+    background: #ff6b00;
+    color: #fff;
+}
+
+.tp-ai-product-card__btn--primary:hover {
+    background: #ff8533;
+    color: #fff;
+}
+
+.tp-ai-product-card__btn--secondary {
+    background: transparent;
+    color: var(--text-primary, #f0ece4);
+    border: 1px solid var(--border, #2a2a2a);
+}
+
+.tp-ai-product-card__btn--secondary:hover {
+    border-color: #ff6b00;
+    color: #ff6b00;
+}
+
+/* AI Loading State */
+.tp-ai-loading {
+    text-align: center;
+    padding: 40px;
+}
+
+.tp-ai-loading__spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--border, #2a2a2a);
+    border-top-color: #ff6b00;
+    border-radius: 50%;
+    animation: tp-spin 0.8s linear infinite;
+    margin: 0 auto 16px;
+}
+
+@keyframes tp-spin {
+    to { transform: rotate(360deg); }
+}
+
+.tp-ai-loading__text {
+    color: var(--text-muted, #6a6560);
+    font-size: 0.9rem;
+}
+
+/* Dealer Portal */
+.tp-dealer-portal .tp-card {
+    background: var(--bg-card, #1e1e1e);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 10px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.tp-dealer-portal .tp-card:hover {
+    border-color: #ff6b00;
+    transform: translateY(-2px);
+}
+
+/* Fleet Dashboard */
+.tp-fleet-dashboard table {
+    border-collapse: collapse;
+}
+
+.tp-fleet-dashboard th {
+    background: var(--bg-card, #1e1e1e);
+}
+
+.tp-fleet-dashboard tr:hover td {
+    background: rgba(255, 107, 0, 0.03);
+}
+
+/* WhatsApp Float Enhancement */
+.tp-whatsapp-chat-box {
+    position: fixed;
+    bottom: 90px;
+    right: 24px;
+    width: 340px;
+    background: var(--bg-surface, #141414);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    z-index: 899;
+    overflow: hidden;
+    transform: translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tp-whatsapp-chat-box--open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+.tp-whatsapp-chat-box__header {
+    background: #25d366;
+    color: #fff;
+    padding: 16px 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.tp-whatsapp-chat-box__body {
+    padding: 16px 20px;
+}
+
+.tp-whatsapp-chat-box__body textarea {
+    width: 100%;
+    border: 1px solid var(--border, #2a2a2a);
+    background: var(--bg-card, #1e1e1e);
+    color: var(--text-primary, #f0ece4);
+    border-radius: 8px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    resize: none;
+    min-height: 80px;
+}
+
+.tp-whatsapp-chat-box__body textarea:focus {
+    outline: none;
+    border-color: #25d366;
+}
+
+.tp-whatsapp-chat-box__send {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    background: #25d366;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.tp-whatsapp-chat-box__send:hover {
+    background: #20bd5a;
+}
+
+/* Garage Map Container */
+.tp-garage-map {
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--bg-card, #1e1e1e);
+    border: 1px solid var(--border, #2a2a2a);
+    margin-bottom: 24px;
+}
+
+/* Garage Detail Page */
+.tp-garage-detail {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    padding-top: calc(var(--header-height, 72px) + 40px);
+}
+
+@media (max-width: 768px) {
+    .tp-garage-detail {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tp-garage-detail__sidebar {
+    position: sticky;
+    top: calc(var(--header-height, 72px) + 20px);
+    align-self: start;
+}
+
+.tp-garage-info-card {
+    background: var(--bg-surface, #141414);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.tp-garage-info-card__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border, #2a2a2a);
+}
+
+.tp-garage-info-card__item:last-child {
+    border-bottom: none;
+}
+
+.tp-garage-info-card__icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 107, 0, 0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1rem;
+}
+
+.tp-garage-info-card__label {
+    font-size: 0.75rem;
+    color: var(--text-muted, #6a6560);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.tp-garage-info-card__value {
+    font-size: 0.95rem;
+    color: var(--text-primary, #f0ece4);
+    margin-top: 2px;
+}
+
+/* Garage Services List */
+.tp-garage-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.tp-garage-service-tag {
+    padding: 6px 14px;
+    background: var(--bg-card, #1e1e1e);
+    border: 1px solid var(--border, #2a2a2a);
+    border-radius: 100px;
+    font-size: 0.8rem;
+    color: var(--text-secondary, #b0aaa0);
+}
+
+/* Garage Reviews */
+.tp-garage-review {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border, #2a2a2a);
+}
+
+.tp-garage-review:last-child {
+    border-bottom: none;
+}
+
+.tp-garage-review__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.tp-garage-review__avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--bg-elevated, #282828);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #ff6b00;
+}
+
+.tp-garage-review__name {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.tp-garage-review__date {
+    font-size: 0.75rem;
+    color: var(--text-muted, #6a6560);
+}
+
+.tp-garage-review__stars {
+    color: #f59e0b;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.tp-garage-review__text {
+    font-size: 0.9rem;
+    color: var(--text-secondary, #b0aaa0);
+    line-height: 1.6;
+}
